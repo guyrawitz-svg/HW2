@@ -111,11 +111,11 @@ public class BigramModel {
     public int[][] buildCountsArray(String fileName, String[] vocabulary) throws IOException { // Question 2
         BufferedReader buff = new BufferedReader(new FileReader(fileName));
         int[][] res = new int[vocabulary.length][vocabulary.length];
-        for (int i =0;i<vocabulary.length;i++){
-            for (int j =0;j<vocabulary.length;j++){
-                res[i][j]=0;
-            }
-        }
+        // for (int i =0;i<vocabulary.length;i++){
+        //     for (int j =0;j<vocabulary.length;j++){
+        //         res[i][j]=0;
+        //     }
+        // }
         String line = buff.readLine();
         while (line != null){
             String[] linewords = line.split("\\s+");

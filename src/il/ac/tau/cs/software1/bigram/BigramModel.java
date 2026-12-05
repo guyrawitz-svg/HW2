@@ -88,8 +88,8 @@ public class BigramModel {
         while (line != null){
             String[] linewords = line.split("\\s+");
             for (int i=0;i<linewords.length;i++){
-                if (findIndex(tokens, linewords[i])==-1){
-                    tokens[count]=linewords[i];
+                if (findIndex(tokens, normalizeWord(linewords[i]))==-1){
+                    tokens[count]=normalizeWord(linewords[i]);
                     count++;
                 }
             }

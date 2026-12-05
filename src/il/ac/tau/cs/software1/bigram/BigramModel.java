@@ -148,6 +148,7 @@ public class BigramModel {
             buffvoc.newLine();
             buffvoc.write(i + "," + voc[i]);
         }
+        buffvoc.newLine();
         buffvoc.close();
         int[][] counts = buildCountsArray(fileName, voc);
         for (int i=0;i<voc.length;i++){

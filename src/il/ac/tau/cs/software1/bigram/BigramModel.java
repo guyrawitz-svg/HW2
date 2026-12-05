@@ -96,8 +96,7 @@ public class BigramModel {
             line = buff.readLine();
         }
         buff.close();
-        
-        return null;
+        return tokens;
     }
 
     /*

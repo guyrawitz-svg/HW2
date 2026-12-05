@@ -124,7 +124,7 @@ public class BigramModel {
             linewords[0] = normalizeWord(linewords[0]);
             for (int i=0;i<linewords.length-1;i++){
                 linewords[i+1] = normalizeWord(linewords[i+1]);
-                if (findIndex(vocabulary, linewords[i])==-1 && linewords[i]!=null && findIndex(vocabulary, linewords[i+1])==-1 && linewords[i+1]!=null){
+                if (findIndex(vocabulary, linewords[i])!=-1 && linewords[i]!=null && findIndex(vocabulary, linewords[i+1])!=-1 && linewords[i+1]!=null){
                     res[findIndex(vocabulary, linewords[i])][findIndex(vocabulary, linewords[i+1])]++;
                 }
             }

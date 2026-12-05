@@ -159,7 +159,8 @@ public class BigramModel {
                 }
             }
         }
-
+        buff.close();
+        buffcounts.close();
 
 
     }

@@ -96,7 +96,11 @@ public class BigramModel {
             line = buff.readLine();
         }
         buff.close();
-        return tokens;
+        String[] res = new String[count];
+        for (int i=0;i<count;i++){
+            res[i]=tokens[i];
+        }
+        return res;
     }
 
     /*

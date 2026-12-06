@@ -10,14 +10,24 @@ public class NaiveInventory implements Inventory {
 	// TODO: add the fields:
 	//       - an array of Collectibles (it may be larger than the number of items actually stored)
 	//       - an int that counts how many items are actually stored
+	Collectible[] inv = new Collectible[INITIAL_CAPACITY];
+	int itemcount = 0;
 
 	public NaiveInventory() {
-		// TODO: implement
+		
 	}
 
 	@Override
 	public void collect(Collectible collectible) {
-		// TODO: implement
+		inv[itemcount]=collectible;
+		itemcount++;
+		if (itemcount==inv.length){
+			Collectible[] inv2 = new Collectible[2*inv.length];
+			for (int i=0; i<inv.length;i++){
+				inv2[i]=inv[i];
+			}
+		inv = inv2;
+		}
 	}
 
 	@Override

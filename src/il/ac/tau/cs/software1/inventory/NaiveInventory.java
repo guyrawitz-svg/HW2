@@ -21,23 +21,23 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public void collect(Collectible collectible) {
-		inv[count]=collectible;
-		count++;
-		if (count==inv.length){
-			Collectible[] inv2 = new Collectible[2*inv.length];
-			for (int i=0; i<inv.length;i++){
-				inv2[i]=inv[i];
+		this.inv[this.count]=collectible;
+		this.count++;
+		if (this.count==this.inv.length){
+			Collectible[] inv2 = new Collectible[2*this.inv.length];
+			for (int i=0; i<this.inv.length;i++){
+				inv2[i]=this.inv[i];
 			}
-		inv = inv2;
+		this.inv = inv2;
 		}
 	}
 
 	@Override
 	public float getTotalWeight() {
 		float total = 0;
-		for (int i = 0; i<inv.length;i++){
-			if (inv[i]!=null){
-			total = total + inv[i].getWeight();
+		for (int i = 0; i<this.inv.length;i++){
+			if (this.inv[i]!=null){
+			total = total + this.inv[i].getWeight();
 			}
 		}
 		return total;
@@ -45,12 +45,12 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public int getCurrentCount() {
-		return count;
+		return this.count;
 	}
 
 	// Returns the array of Collectibles that is stored in the field of this class
 	public Collectible[] getCollArr() {
 		// TODO: implement
-		return inv;
+		return this.inv;
 	}
 }

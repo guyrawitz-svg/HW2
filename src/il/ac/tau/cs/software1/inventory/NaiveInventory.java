@@ -16,8 +16,8 @@ public class NaiveInventory implements Inventory {
 	int b = 0;
 
 	public NaiveInventory() {
-		inv = a;
-		itemcount = b;
+		inv = new Collectible[INITIAL_CAPACITY];
+		itemcount = 0;
 		
 	}
 

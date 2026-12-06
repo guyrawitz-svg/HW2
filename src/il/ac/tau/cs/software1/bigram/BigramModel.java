@@ -5,6 +5,8 @@ import java.io.BufferedWriter;
 import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.StandardOpenOption;
 import java.util.Locale;
 
 public class BigramModel {
@@ -139,6 +141,7 @@ public class BigramModel {
      * @pre: fileName is a legal file path
      */
     public void saveModel(String fileName) throws IOException { // Question 3
+        
         BufferedReader buff  = new BufferedReader(new FileReader(fileName));
         BufferedWriter buffvoc = new BufferedWriter(new FileWriter("all_you_need_model.voc"));
         BufferedWriter buffcounts = new BufferedWriter(new FileWriter("all_you_need_model.counts"));
@@ -149,6 +152,7 @@ public class BigramModel {
             buffvoc.write(i + "," + voc[i]);
         }
         buffvoc.newLine();
+        
         buffvoc.close();
         int[][] counts = buildCountsArray(fileName, voc);
         for (int i=0;i<voc.length;i++){

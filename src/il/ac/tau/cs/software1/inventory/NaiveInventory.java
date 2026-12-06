@@ -23,14 +23,14 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public void collect(Collectible collectible) {
-		this.inv[this.itemcount]=collectible;
-		this.itemcount++;
-		if (this.itemcount==this.inv.length){
-			Collectible[] inv2 = new Collectible[2*this.inv.length];
-			for (int i=0; i<this.inv.length;i++){
-				inv2[i]=this.inv[i];
+		inv[itemcount]=collectible;
+		itemcount++;
+		if (itemcount==inv.length){
+			Collectible[] inv2 = new Collectible[2*inv.length];
+			for (int i=0; i<inv.length;i++){
+				inv2[i]=inv[i];
 			}
-		this.inv = inv2;
+		inv = inv2;
 		}
 	}
 

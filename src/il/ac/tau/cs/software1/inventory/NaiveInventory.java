@@ -32,19 +32,21 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public float getTotalWeight() {
-		// TODO: implement
-		return 0.f;
+		float total = 0;
+		for (int i = 0; i<inv.length;i++){
+			total = total + inv[i].getWeight();
+		}
+		return total;
 	}
 
 	@Override
 	public int getCurrentCount() {
-		// TODO: implement
-		return 0;
+		return itemcount;
 	}
 
 	// Returns the array of Collectibles that is stored in the field of this class
 	public Collectible[] getCollArr() {
 		// TODO: implement
-		return null;
+		return inv;
 	}
 }

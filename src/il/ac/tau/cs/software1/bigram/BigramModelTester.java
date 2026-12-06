@@ -44,8 +44,8 @@ public class BigramModelTester {
         }
 
         sG.initModel(ALL_YOU_NEED_FILENAME);
-        sG.saveModel(ALL_YOU_NEED_MODEL_DIR);
-        sG.loadModel(ALL_YOU_NEED_MODEL_DIR);
+        sG.saveModel(ALL_YOU_NEED_MODEL_DIR+".voc");
+        sG.loadModel(ALL_YOU_NEED_MODEL_DIR+".counts");
 
         if (!Arrays.equals(sG.mVocabulary, new String[]{"love", "all", "you", "need", "is"})) {
             System.out.println("Error 4.1");
